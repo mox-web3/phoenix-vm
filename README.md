@@ -19,6 +19,9 @@ Powered by native QEMU + WHPX acceleration — no VirtualBox or VMware required.
 ## Why Phoenix OS?
 
 Setting up a properly isolated Kali + Whonix lab on Windows usually means fighting VirtualBox networking bugs, leaky clipboards, and heavy RAM overhead. **Phoenix OS** packages both VMs into a portable, standalone **2.91 GB** QEMU bundle with an automated launcher, dynamic RAM scaling, and a live security watchdog.
+<img width="631" height="373" alt="Screenshot 2026-12-14 010242" src="https://github.com/user-attachments/assets/119ee71f-23c4-47a3-87fe-0f10947fe675" />
+<img width="1917" height="548" alt="Screenshot 2026-12-14 010724" src="https://github.com/user-attachments/assets/8b441d78-7a74-47be-8f6e-9afc49cc3c78" />
+<img width="507" height="208" alt="Screenshot 2026-12-14 010405" src="https://github.com/user-attachments/assets/95f36325-4484-466f-9fc4-086e56af7e16" />
 
 ---
 

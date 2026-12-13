@@ -5,10 +5,10 @@
 **One-click isolated Kali Linux + Whonix Tor Gateway workstation for Windows 10/11.**  
 Powered by native QEMU + WHPX acceleration — no VirtualBox or VMware required.
 
-[[https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows]](https://github.com/mox-web3/phoenix-vm)
-[[https://img.shields.io/badge/Engine-QEMU%20%2B%20WHPX-FF6B00?style=for-the-badge]](https://qemu.weilnetz.de/w64/)
-[[https://img.shields.io/badge/Bundle-2.91%20GB-2EA043?style=for-the-badge]](https://huggingface.co/datasets/karixweb/phoenix-vm/resolve/main/PhoenixOS_v1.zip)
-[[https://img.shields.io/badge/License-MIT-blue?style=for-the-badge]](LICENSE)
+<a href="https://github.com/mox-web3/phoenix-vm"><img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows" alt="Platform"></a>
+<a href="https://qemu.weilnetz.de/w64/"><img src="https://img.shields.io/badge/Engine-QEMU%20%2B%20WHPX-FF6B00?style=for-the-badge" alt="Hypervisor"></a>
+<a href="https://huggingface.co/datasets/karixweb/phoenix-vm/resolve/main/PhoenixOS_v1.zip"><img src="https://img.shields.io/badge/Bundle-2.91%20GB-2EA043?style=for-the-badge" alt="Size"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License"></a>
 
 [**Download PhoenixOS_v1.zip (2.91 GB)**](https://huggingface.co/datasets/karixweb/phoenix-vm/resolve/main/PhoenixOS_v1.zip) • [**Quick Start**](#quick-start) • [**Security Architecture**](#security-architecture) • [**FAQ**](#faq--troubleshooting)
 
@@ -20,7 +20,7 @@ Powered by native QEMU + WHPX acceleration — no VirtualBox or VMware required.
 
 Setting up a properly isolated Kali + Whonix lab on Windows usually means fighting VirtualBox networking bugs, leaky clipboards, and heavy RAM overhead. **Phoenix OS** packages both VMs into a portable, standalone **2.91 GB** QEMU bundle with an automated launcher, dynamic RAM scaling, and a live security watchdog.
 <img width="631" height="373" alt="Screenshot 2026-12-14 010242" src="https://github.com/user-attachments/assets/119ee71f-23c4-47a3-87fe-0f10947fe675" />
-<img width="1917" height="548" alt="Screenshot 2026-12-14 010724" src="https://github.com/user-attachments/assets/8b441d78-7a74-47be-8f6e-9afc49cc3c78" />
+<img width="1275" height="486" alt="Screenshot 2026-12-14 010701" src="https://github.com/user-attachments/assets/6c8cded5-2a7b-441b-9699-66c83db453cf" />
 <img width="507" height="208" alt="Screenshot 2026-12-14 010405" src="https://github.com/user-attachments/assets/95f36325-4484-466f-9fc4-086e56af7e16" />
 
 ---
